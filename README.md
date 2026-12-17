@@ -1,4 +1,4 @@
-# GotyTube — Reproductor de Música Nativo para Android
+# 🎵 GotyTube — Reproductor de Música Nativo para Android
 
 ¡Hola, hermano! Bienvenido a **GotyTube**, la aplicación de música nativa para Android hecha con mucho cariño, sin librerías externas, sin complicaciones y pensada para que escuches tu música local como se merece: rápido, directo y sin que te estorben cosas que no necesitas.
 
@@ -6,7 +6,7 @@ Si te cansaste de reproductores que traen mil funciones que nunca usas, que cons
 
 ---
 
-## ¿Qué es GotyTube?
+## 📱 ¿Qué es GotyTube?
 
 GotyTube es un reproductor de música local nativo para Android 5.0 (API 21) en adelante. Está escrito en **Java puro**, usa el **MediaStore** del sistema para indexar tu biblioteca, y no depende de ninguna librería de terceros para funcionar. Eso lo hace rápido, estable y fácil de mantener.
 
@@ -14,9 +14,9 @@ Está diseñada para ser liviana en recursos, respetuosa con tu batería y total
 
 ---
 
-## Funcionalidades Principales
+## 🎧 Funcionalidades Principales
 
-### Biblioteca musical
+### 📚 Biblioteca musical
 GotyTube lee la música de tu teléfono directamente desde el índice del sistema (MediaStore) y la organiza en pestañas:
 
 - **Canciones**: lista completa de todos los tracks encontrados.
@@ -27,7 +27,7 @@ GotyTube lee la música de tu teléfono directamente desde el índice del sistem
 
 La biblioteca se actualiza al detectar cambios en el almacenamiento, así que si copiás música nueva, la app la verá.
 
-### Reproducción de audio
+### ▶️ Reproducción de audio
 Motor de audio basado en `MediaPlayer` de Android con:
 
 - Play / pausa / anterior / siguiente.
@@ -37,7 +37,7 @@ Motor de audio basado en `MediaPlayer` de Android con:
 - Control de enfoque de audio (pausa automática si recibís una llamada o sacás los auriculares).
 - Temporizador de sueño para apagar la reproducción después de un tiempo.
 
-### Letras de canciones
+### 🎶 Letras de canciones
 GotyTube busca y muestra las letras de lo que estás escuchando, con este orden de prioridad:
 
 1. Letra guardada manualmente en el archivo.
@@ -47,18 +47,18 @@ GotyTube busca y muestra las letras de lo que estás escuchando, con este orden 
 
 Las letras sincronizadas se muestran al ritmo de la canción para que puedas seguirla mientras escuchás.
 
-### Carátulas y arte de álbum
+### 🖼️ Carátulas y arte de álbum
 La app muestra la carátula de cada canción, leyéndola de los metadatos del archivo o generando una representación visual si no hay imagen disponible.
 
-### Ecualizador y controles de sonido
+### 🎚️ Ecualizador y controles de sonido
 Incluye ecualizador para ajustar frecuencias graves, medios y agudos a tu gusto, junto con controles de volumen y balance.
 
-### Notificación y segundo plano
+### 🔔 Notificación y segundo plano
 Gracias a `PlaybackService`, la música sigue sonando aunque cierres la app o bloquees el pantalla. Las notificaciones te permiten controlar la reproducción sin tener que abrir GotyTube de nuevo.
 
 ---
 
-## Estructura del Proyecto
+## 🧱 Estructura del Proyecto
 
 ```
 GotyTube/
@@ -111,7 +111,7 @@ GotyTube/
 
 ---
 
-## Tecnologías Utilizadas
+## 🛠️ Tecnologías Utilizadas
 
 GotyTube está construida con la pila nativa de Android, sin frameworks pesados ni dependencias externas:
 
@@ -127,7 +127,7 @@ No usa Gradle, no usa Kotlin, no usa Jetpack, no usa librerías de terceros para
 
 ---
 
-## Cómo Instalar GotyTube
+## 📦 Cómo Instalar GotyTube
 
 ### Opción 1: Instalar el APK (más fácil)
 
@@ -158,7 +158,7 @@ Esto generará el archivo `build/GotyTube.apk` firmado y listo para instalar.
 
 ---
 
-## Cómo Usar GotyTube
+## 🚀 Cómo Usar GotyTube
 
 1. **Abrí la app** y esperá un momento mientras indexa tu música.
 2. **Navegá por las pestañas**: Canciones, Álbumes, Artistas, Listas o Carpetas.
@@ -170,7 +170,7 @@ Esto generará el archivo `build/GotyTube.apk` firmado y listo para instalar.
 
 ---
 
-## Contribuir
+## 🤝 Contribuir
 
 GotyTube es un proyecto abierto a mejoras. Si tenés ideas para agregar nuevas funciones, corregir bugs, traducir a más idiomas o mejorar el diseño, sos más que bienvenido:
 
@@ -184,13 +184,13 @@ También podés abrir **Issues** para reportar bugs o sugerir características.
 
 ---
 
-## Licencia
+## 📄 Licencia
 
 Este proyecto se distribuye bajo términos abiertos. Los iconos de Iconly están bajo licencia MIT. Las tipografías Figtree y Bricolage Grotesque están bajo la SIL Open Font License (OFL). Revisá los archivos correspondientes para más detalles.
 
 ---
 
-## Créditos
+## 🙌 Créditos
 
 - **GotyTube** — Reproductor de música nativo para Android.
 - **Iconos**: [Iconly](https://web.iconly.pro/?is_free=1) (paquete react-iconly, MIT); íconos de pausa, anterior, siguiente, aleatorio, repetir, cola, nota y cerrar son propios.
